@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arsenal FC - The Gunners</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f1f1;
+    color: #222;
+}
+
+header {
+    background: #db0007;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 45px;
+    letter-spacing: 3px;
+}
+
+nav {
+    background: #9c0005;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+.hero {
+    background: linear-gradient(#0008,#0008),
+    url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1600");
+    background-size: cover;
+    background-position: center;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h2 {
+    font-size: 45px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: #db0007;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.players {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 10px #0002;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.number {
+    background: #db0007;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card h3 {
+    color: #db0007;
+    margin-bottom: 10px;
+}
+
+.about {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    line-height: 2;
+}
+
+button {
+    background: #db0007;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #9c0005;
+}
+
+footer {
+    background: #9c0005;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ARSENAL FC</h1>
+    <p>🔴 THE GUNNERS ⚪</p>
+</header>
+
+<nav>
+    <a href="#home">หน้าแรก</a>
+    <a href="#players">นักเตะ</a>
+    <a href="#about">เกี่ยวกับทีม</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>COME ON YOU GUNNERS!</h2>
+    <p>Victoria Concordia Crescit</p>
+    <p>ชัยชนะเกิดจากความสามัคคี</p>
+</section>
+
+<section class="container" id="players">
+    <h2 class="section-title">⚽ ทีมชุดใหญ่ ARSENAL</h2>
+
+    <div class="players">
+
+        <div class="card">
+            <div class="number">22</div>
+            <h3>David Raya</h3>
+            <p>ผู้รักษาประตู</p>
+        </div>
+
+        <div class="card">
+            <div class="number">2</div>
+            <h3>William Saliba</h3>
+            <p>กองหลัง</p>
+        </div>
+
+        <div class="card">
+            <div class="number">6</div>
+            <h3>Gabriel Magalhães</h3>
+            <p>กองหลัง</p>
+        </div>
+
+        <div class="card">
+            <div class="number">4</div>
+            <h3>Ben White</h3>
+            <p>กองหลัง</p>
+        </div>
+
+        <div class="card">
+            <div class="number">41</div>
+            <h3>Declan Rice</h3>
+            <p>กองกลาง</p>
+        </div>
+
+        <div class="card">
+            <div class="number">8</div>
+            <h3>Martin Ødegaard</h3>
+            <p>กองกลาง</p>
+        </div>
+
+        <div class="card">
+            <div class="number">36</div>
+            <h3>Martín Zubimendi</h3>
+            <p>กองกลาง</p>
+        </div>
+
+        <div class="card">
+            <div class="number">7</div>
+            <h3>Bukayo Saka</h3>
+            <p>กองหน้า</p>
+        </div>
+
+        <div class="card">
+            <div class="number">11</div>
+            <h3>Gabriel Martinelli</h3>
+            <p>กองหน้า</p>
+        </div>
+
+        <div class="card">
+            <div class="number">14</div>
+            <h3>Viktor Gyökeres</h3>
+            <p>กองหน้า</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="container" id="about">
+    <h2 class="section-title">เกี่ยวกับสโมสร</h2>
+
+    <div class="about">
+        <p><b>ชื่อทีม:</b> Arsenal Football Club</p>
+        <p><b>ฉายา:</b> The Gunners</p>
+        <p><b>ประเทศ:</b> อังกฤษ</p>
+        <p><b>สนามเหย้า:</b> Emirates Stadium</p>
+        <p><b>สีประจำทีม:</b> แดงและขาว</p>
+
+        <button onclick="showMessage()">
+            COME ON ARSENAL!
+        </button>
+    </div>
+</section>
+
+<footer>
+    <h3>ARSENAL FOOTBALL CLUB</h3>
+    <p>🔴 Once a Gunner, Always a Gunner ⚪</p>
+    <p>© 2026 Arsenal Fan Website</p>
+</footer>
+
+<script>
+function showMessage() {
+    alert("COME ON YOU GUNNERS! 🔴⚪");
+}
+</script>
+
+</body>
+</html>
